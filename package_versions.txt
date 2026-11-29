@@ -17,7 +17,7 @@ bsdutils                                                                      1:
 ca-certificates                                                               20260816ubuntu0.24.04.2                       deb                         
 catatonit                                                                     0.1.7-1                                       deb                         
 certifi                                                                       2026.11.20                                    python                      
-charset-normalizer                                                            3.5.2                                         python                      
+charset-normalizer                                                            3.5.3                                         python                      
 cloud.google.com/go/auth                                                      v0.24.1                                       go-module                   
 cloud.google.com/go/auth/oauth2adapt                                          v0.3.0                                        go-module                   
 cloud.google.com/go/compute/metadata                                          v0.10.0                                       go-module                   
@@ -45,8 +45,8 @@ diffutils                                                                     1:
 dirmngr                                                                       2.4.4-2ubuntu17.6                             deb                         
 docker                                                                        6.0.1                                         python                      
 docker-buildx-plugin                                                          0.39.1-1~ubuntu.24.04~noble                   deb                         
-docker-ce                                                                     5:29.10.0-1~ubuntu.24.04~noble                deb                         
-docker-ce-cli                                                                 5:29.10.0-1~ubuntu.24.04~noble                deb                         
+docker-ce                                                                     5:29.10.1-1~ubuntu.24.04~noble                deb                         
+docker-ce-cli                                                                 5:29.10.1-1~ubuntu.24.04~noble                deb                         
 dpkg                                                                          1.22.6ubuntu6.6                               deb                         
 e2fsprogs                                                                     1.47.0-2.4~exp1ubuntu4.1                      deb                         
 findutils                                                                     4.9.0-5build1                                 deb                         
@@ -257,8 +257,7 @@ github.com/mistifyio/go-zfs/v4                                                v4
 github.com/mitchellh/copystructure                                            v1.2.0                                        go-module                   
 github.com/mitchellh/go-wordwrap                                              v1.0.1                                        go-module                   
 github.com/mitchellh/reflectwalk                                              v1.0.2                                        go-module                   
-github.com/moby/buildkit                                                      v0.35.0                                       go-module                   
-github.com/moby/buildkit                                                      v0.35.1                                       go-module                   
+github.com/moby/buildkit                                                      v0.35.1                                       go-module  (+1 duplicate)   
 github.com/moby/docker-image-spec                                             v1.3.1                                        go-module  (+1 duplicate)   
 github.com/moby/extensions                                                    v0.0.0-20261026144205-2b6b3bd5fa82            go-module                   
 github.com/moby/go-archive                                                    v0.2.0                                        go-module                   
@@ -269,10 +268,10 @@ github.com/moby/moby/api                                                      v1
 github.com/moby/moby/api                                                      v1.57.0                                       go-module                   
 github.com/moby/moby/client                                                   v0.6.0                                        go-module                   
 github.com/moby/moby/client                                                   v0.6.3                                        go-module                   
-github.com/moby/moby/v2                                                       v2.0.0-beta.30.0.20261113133159-06db1734267b  go-module  (+1 duplicate)   
+github.com/moby/moby/v2                                                       v2.0.0-beta.31.0.20261124180305-54cd494d0b39  go-module  (+1 duplicate)   
 github.com/moby/patternmatcher                                                v0.6.1                                        go-module  (+1 duplicate)   
 github.com/moby/policy-helpers                                                v0.0.0-20261111163703-6acab594b423            go-module  (+1 duplicate)   
-github.com/moby/profiles/apparmor                                             v0.3.0                                        go-module                   
+github.com/moby/profiles/apparmor                                             v0.3.1                                        go-module                   
 github.com/moby/profiles/seccomp                                              v0.3.0                                        go-module                   
 github.com/moby/pubsub                                                        v1.0.0                                        go-module                   
 github.com/moby/spdystream                                                    v0.5.1                                        go-module  (+1 duplicate)   
@@ -288,7 +287,7 @@ github.com/moby/sys/signal                                                    v0
 github.com/moby/sys/symlink                                                   v0.3.0                                        go-module  (+1 duplicate)   
 github.com/moby/sys/user                                                      v0.4.0                                        go-module                   
 github.com/moby/sys/user                                                      v0.4.1                                        go-module  (+1 duplicate)   
-github.com/moby/sys/user                                                      v0.5.0                                        go-module                   
+github.com/moby/sys/user                                                      v0.5.1                                        go-module                   
 github.com/moby/sys/userns                                                    v0.2.1                                        go-module  (+4 duplicates)  
 github.com/moby/term                                                          v0.5.2                                        go-module  (+1 duplicate)   
 github.com/modern-go/concurrent                                               v0.0.0-20180306012644-bacd9c7ef1dd            go-module                   
@@ -439,7 +438,7 @@ golang.org/x/text                                                             v0
 golang.org/x/text                                                             v0.43.0                                       go-module                   
 golang.org/x/text                                                             v0.44.0                                       go-module                   
 golang.org/x/time                                                             v0.16.0                                       go-module  (+2 duplicates)  
-google-chrome-stable                                                          158.0.8127.36-1                               deb                         
+google-chrome-stable                                                          158.0.8127.88-1                               deb                         
 google.golang.org/api                                                         v0.304.0                                      go-module                   
 google.golang.org/genproto                                                    v0.0.0-20261012220534-4341edf3f941            go-module                   
 google.golang.org/genproto/googleapis/api                                     v0.0.0-20260825221802-da73d73af1c5            go-module                   
@@ -484,8 +483,8 @@ libacl1                                                                       2.
 libapparmor1                                                                  4.0.1really4.0.1-0ubuntu0.24.04.9             deb                         
 libapt-pkg6.0t64                                                              2.8.4ubuntu0.1                                deb                         
 libargon2-1                                                                   0~20190702+dfsg-4build1                       deb                         
-libasound2-data                                                               1.2.11-1ubuntu0.3                             deb                         
-libasound2t64                                                                 1.2.11-1ubuntu0.3                             deb                         
+libasound2-data                                                               1.2.11-1ubuntu0.5                             deb                         
+libasound2t64                                                                 1.2.11-1ubuntu0.5                             deb                         
 libassuan0                                                                    2.5.6-1build1                                 deb                         
 libatk-bridge2.0-0t64                                                         2.52.0-1build1                                deb                         
 libatk1.0-0t64                                                                2.52.0-1build1                                deb                         
@@ -524,9 +523,9 @@ libdrm-common                                                                 2.
 libdrm-intel1                                                                 2.4.125-1ubuntu0.1~24.04.2                    deb                         
 libdrm2                                                                       2.4.125-1ubuntu0.1~24.04.2                    deb                         
 libedit2                                                                      3.1-20230828-1build1                          deb                         
-libelf1t64                                                                    0.190-1.1ubuntu0.1                            deb                         
+libelf1t64                                                                    0.190-1.1ubuntu0.2                            deb                         
 libepoxy0                                                                     1.5.10-1build1                                deb                         
-libexpat1                                                                     2.6.1-2ubuntu0.6                              deb                         
+libexpat1                                                                     2.6.1-2ubuntu0.7                              deb                         
 libext2fs2t64                                                                 1.47.0-2.4~exp1ubuntu4.1                      deb                         
 libfdisk1                                                                     2.39.3-9ubuntu6.6                             deb                         
 libffi8                                                                       3.4.6-1build1                                 deb                         
@@ -625,9 +624,9 @@ libsepol2                                                                     3.
 libsharpyuv0                                                                  1.3.2-0.4build3                               deb                         
 libsm6                                                                        2:1.2.3-1build3                               deb                         
 libsmartcols1                                                                 2.39.3-9ubuntu6.6                             deb                         
-libsqlite3-0                                                                  3.45.1-1ubuntu2.9                             deb                         
+libsqlite3-0                                                                  3.45.1-1ubuntu2.11                            deb                         
 libss2                                                                        1.47.0-2.4~exp1ubuntu4.1                      deb                         
-libssh-4                                                                      0.10.6-2ubuntu0.5                             deb                         
+libssh-4                                                                      0.10.6-2ubuntu0.6                             deb                         
 libssl3t64                                                                    3.0.13-0ubuntu3.16                            deb                         
 libstdc++6                                                                    14.2.0-4ubuntu2~24.04.1                       deb                         
 libsystemd-shared                                                             255.4-1ubuntu8.19                             deb                         
@@ -635,7 +634,7 @@ libsystemd0                                                                   25
 libtasn1-6                                                                    4.19.0-3ubuntu0.24.04.2                       deb                         
 libthai-data                                                                  0.1.29-2build1                                deb                         
 libthai0                                                                      0.1.29-2build1                                deb                         
-libtiff6                                                                      4.5.1+git230720-4ubuntu2.5                    deb                         
+libtiff6                                                                      4.5.1+git230720-4ubuntu2.6                    deb                         
 libtinfo6                                                                     6.4+20240113-1ubuntu2.2                       deb                         
 libudev1                                                                      255.4-1ubuntu8.19                             deb                         
 libunistring5                                                                 1.1-2build1.1                                 deb                         
@@ -675,7 +674,7 @@ libxdmcp6                                                                     1:
 libxext6                                                                      2:1.3.4-1build2                               deb                         
 libxfixes3                                                                    1:6.0.0-2build1                               deb                         
 libxfont2                                                                     1:2.0.6-1+deb13u1build0.24.04.2               deb                         
-libxi6                                                                        2:1.8.1-1build1                               deb                         
+libxi6                                                                        2:1.8.1-1ubuntu0.1                            deb                         
 libxinerama1                                                                  2:1.1.4-3build1                               deb                         
 libxkbcommon0                                                                 1.6.0-1build1                                 deb                         
 libxkbfile1                                                                   1:1.1.0-1build4                               deb                         
@@ -684,7 +683,7 @@ libxmu6                                                                       2:
 libxmuu1                                                                      2:1.1.3-3build2                               deb                         
 libxpm4                                                                       1:3.5.17-1ubuntu0.24.04.2                     deb                         
 libxrandr2                                                                    2:1.5.2-2build1                               deb                         
-libxrender1                                                                   1:0.9.10-1.1build1                            deb                         
+libxrender1                                                                   1:0.9.10-1.1ubuntu0.1                         deb                         
 libxshmfence1                                                                 1.3-1build5                                   deb                         
 libxt6t64                                                                     1:1.2.1-1.2build1                             deb                         
 libxtables12                                                                  1.8.10-3ubuntu2                               deb                         
@@ -706,7 +705,7 @@ netcat-openbsd                                                                1.
 nftables                                                                      1.0.9-1ubuntu0.1                              deb                         
 openssl                                                                       3.0.13-0ubuntu3.16                            deb                         
 outcome                                                                       1.3.0.post0                                   python                      
-packaging                                                                     26.3                                          python                      
+packaging                                                                     26.4                                          python                      
 passwd                                                                        1:4.13+dfsg1-4ubuntu3.2                       deb                         
 perl-base                                                                     5.38.2-3.2ubuntu0.7                           deb                         
 pillow                                                                        12.1.1                                        python                      
@@ -751,7 +750,7 @@ tags.cncf.io/container-device-interface/specs-go                              v1
 tar                                                                           1.35+dfsg-3ubuntu0.4                          deb                         
 trio                                                                          0.35.0                                        python                      
 trio-websocket                                                                0.12.2                                        python                      
-tzdata                                                                        2026e-0ubuntu0.24.04.1                        deb                         
+tzdata                                                                        2026f-0ubuntu0.24.04.1                        deb                         
 ubuntu-keyring                                                                2023.11.28.1                                  deb                         
 ubuntu-mono                                                                   24.04-0ubuntu1                                deb                         
 unminimize                                                                    0.2.1                                         deb                         
